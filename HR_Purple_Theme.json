@@ -1,0 +1,15 @@
+{
+  "name": "HR Purple",
+  "dataColors": ["#6C4CF1", "#EF4444", "#10B981", "#0EA5E9", "#F59E0B", "#EC4899", "#C4B5FD", "#312E81"],
+  "background": "#FFFFFF",
+  "foreground": "#1F1B3A",
+  "tableAccent": "#6C4CF1",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1F1B3A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#1F1B3A"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#6C4CF1"}
+  }
+}
